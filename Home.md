@@ -2,5 +2,7 @@
 
 Simple example of spring boot.
 
-2. How to use exception handling in spring boot 
+2. How to use exception handling in spring boot.      
 hystrix-dashboard-test = http://localhost:8091/hystrix/welcome
+
+3. How to use Sleuth for logging.               
