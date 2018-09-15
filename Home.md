@@ -9,3 +9,6 @@ hystrix-dashboard-test = http://localhost:8091/hystrix/welcome
   a. sleuth-demo 
   b. sleuth-server-demo. Run both server. 
   URL = http://localhost:9090/sleuth/demo/client
+
+4. HTTPS example (how to use certificate).  URL = https://localhost:8001/secure/demo/welcome
+   . We need to generate jks file using keygen. Steps are mentioned in keygen-steps.txt file.
