@@ -12,3 +12,5 @@ hystrix-dashboard-test = http://localhost:8091/hystrix/welcome
 
 4. HTTPS example (how to use certificate).  URL = https://localhost:8001/secure/demo/welcome
    . We need to generate jks file using keygen. Steps are mentioned in keygen-steps.txt file.
+
+5. Swagger Examples.    URL = http://localhost:8001/swagger-ui.html  . 
